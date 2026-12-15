@@ -53,3 +53,8 @@ jacocoTestReport {
     }
 }
 
+java {
+    withJavadocJar()
+    withSourcesJar()
+}
+
